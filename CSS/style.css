@@ -1,0 +1,221 @@
+.maincomponent
+{
+    text-align: center;
+    background-color: blue;
+    color:brown;
+}
+
+
+.newrotate 
+{
+    width: 100px;
+    height: 100px;
+    border-radius: 16px;
+    background-color:rgb(160, 20, 20);
+    transition: width 2s,height 2s,transform 2s;
+}
+#newrotate:hover
+{
+    width:400px;
+    height:400px;
+    background-color: aliceblue; 
+    transform:rotate(180deg) ;
+}
+
+.boxcls
+{
+    
+    border: 2px solid pink;
+
+}
+.box
+{
+    width: 180px;
+    height:180px;
+    font-size: 6em;
+    background-color:blueviolet;
+
+}
+#box1
+{
+    
+    background-color: aqua;
+}
+#box1:hover
+{
+    background-color: aqua;
+    width: 500px;
+    height: 250px;
+}
+#box2
+{
+    
+    background-color: blue;
+}
+#box2:hover
+{
+    background-color: blue;
+    width: 500px;
+    height: 250px;
+}
+#box3
+{
+    
+    background-color: bisque;
+}
+#box3:hover
+{
+    background-color: bisque;
+    width: 500px;
+    height: 250px;
+}
+#box4
+{
+    
+    background-color: antiquewhite;
+}
+#box4:hover
+{
+    background-color: antiquewhite;
+    width: 500px;
+    height: 250px;
+}
+#box5
+{
+    
+    background-color: blueviolet;
+    transition:width 2s;
+}
+#box5:hover
+{
+    background-color: blueviolet;
+    width: 500px;
+    height: 250px;
+}
+    
+.newboxs
+{
+   width: 180px;
+    height:180px;
+    font-size: 6em;
+    background-color:blueviolet;
+}
+
+.newbox{
+         border: 2px solid pink;
+
+}
+
+
+#b1{
+   background-color: blueviolet;
+    width: 500px;
+    transition-timing-function:linear;
+}
+#b1:hover{
+    color:aqua;
+    width:300px;
+
+}
+
+#b2{
+    background-color: antiquewhite;
+    width: 500px;
+    transition-timing-function:cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+#b2:hover{
+     color:aqua;
+    width:300px;
+
+}
+
+
+#b3{
+    background-color: bisque;
+    width: 500px;
+    transition-timing-function:cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+#b3:hover{
+         color:aqua;
+    width:300px;
+}
+#b4{
+    background-color: blue;
+    width: 500px;
+    transition-timing-function:cubic-bezier(0.455, 0.03, 0.515, 0.955);
+}
+#b4:hover{
+      color:aqua;
+    width:300px;
+}
+
+#b5{
+    background-color: aqua;
+    width: 500px;
+    transition-timing-function: cubic-bezier(0.445, 0.05, 0.55, 0.95);
+}
+#b5:hover{
+         color:aqua;
+    width:300px;
+}
+.scrollright
+{
+    font-family:'Lucida Sans';
+    font-style: oblique;
+    font-size: 30px;
+    width: 100%;
+    color:black;
+    overflow:hidden;
+    box-sizing: border-box;
+    border: 2px solid red;
+    white-space: nowrap;
+
+}
+.scrollright span
+{
+    display: inline-block;
+    padding-left:100%;
+    animation-name: scroll-right-left;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes scroll-right-left{
+    from{transform:translatex(-100%);}
+    to{transform:translatex(+100%);}
+    
+}
+.scrolltext
+{
+    font-family:'Lucida Sans';
+    font-style: oblique;
+    font-size: 30px;
+    width: 100%;
+    color:blue;
+    overflow:hidden;
+    box-sizing: border-box;
+    border: 2px solid red;
+    white-space: nowrap;
+
+}
+.scrolltext span
+{
+    display: inline-block;
+    padding-left:100%;
+    animation-name: scroll-right-left;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+@keyframes scroll-right-left{
+    from{transform:translatex(-100%);}
+    to{transform:translatex(+100%);}
+    
+}
+
+
+    
+
+
+
